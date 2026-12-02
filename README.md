@@ -9,7 +9,7 @@ There are slides for my series of lectures for
 All recorded videos are in [this YouTube playlist][playlist]
 (все лекции по-русски with English subtitles!).
 
-All compiled slide decks in PDF are [here](https://yegor256.github.io/sqm/).
+All compiled slide decks [in PDF](https://yegor256.github.io/sqm/).
 
 Research questions
 [are here](https://gist.github.com/yegor256/3dde3560d26ba1d7b1d2a91dbe118a12).

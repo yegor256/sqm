@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: Copyright (c) 2023-2026 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+
+--exclude 14-tech-debt/14-tech-debt.tex

@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: Copyright (c) 2023-2026 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+
+[default.extend-words]
+abd = "abd"
+alse = "alse"
+beizer = "beizer"
+cmo = "cmo"
+noo = "noo"
+raison = "raison"
+sherif = "sherif"
+synopsys = "synopsys"
+tect = "tect"
+tre = "tre"
