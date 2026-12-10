@@ -1,5 +1,6 @@
 _minted-*/
 _minted-wp/
+*.ffcode
 .DS_Store
 .idea/
 *.aux
